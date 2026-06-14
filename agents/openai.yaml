@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Interaction Design Memory"
+  short_description: "Preserve UI interaction design rules"
+  default_prompt: "Use $ui-interaction-design-memory after UI interaction changes to update the interaction design memory."
