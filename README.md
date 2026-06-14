@@ -37,6 +37,7 @@ If the implementation conflicts with existing documented design, the agent must 
 
 ```text
 .
+├── LICENSE
 ├── SKILL.md
 ├── README.md
 └── agents/
@@ -44,6 +45,10 @@ If the implementation conflicts with existing documented design, the agent must 
 ```
 
 `SKILL.md` contains the agent-facing workflow. `agents/openai.yaml` contains optional UI metadata for Codex skill lists and prompts.
+
+## License
+
+MIT License.
 
 ## Install For Humans
 
